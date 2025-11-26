@@ -1,0 +1,214 @@
+/* ================================
+   GLOBAL NATURE THEME
+================================ */
+:root {
+  --main-green: #2e7d32;
+  --light-green: #66bb6a;
+  --dark-green: #1b5e20;
+  --earth-brown: #5d4037;
+  --soft-white: #f5f5f5;
+  --text-dark: #2f2f2f;
+  --overlay-dark: rgba(0, 0, 0, 0.4);
+  --shadow-soft: 0 4px 15px rgba(0,0,0,0.1);
+  --font-main: "Poppins", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: var(--font-main);
+}
+
+body {
+  background-color: var(--soft-white);
+  color: var(--text-dark);
+}
+
+/* ================================
+   NAVBAR
+================================ */
+.navbar {
+  background-color: #3DB6B1;
+  padding: 15px 40px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: var(--shadow-soft);
+}
+
+.navbar .logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: var(--light-green);
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+#hero {
+  background: url("https://picsum.photos/id/1018/1800/900") center/cover no-repeat;
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+#hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--overlay-dark);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 2;
+  color: white;
+  max-width: 700px;
+}
+
+.hero-text h2 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.hero-text .btn {
+  padding: 12px 25px;
+  background-color: var(--light-green);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.hero-text .btn:hover {
+  background-color: var(--main-green);
+}
+
+/* ================================
+   CAROUSEL (Nature Style)
+================================ */
+.carousel-wrapper {
+  max-width: 850px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.carousel-caption h5 {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.carousel-caption p {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+/* ================================
+   SECTION HEADERS
+================================ */
+.section-heading {
+  text-align: center;
+  font-size: 32px;
+  margin-top: 40px;
+  margin-bottom: 25px;
+  color: var(--dark-green);
+}
+
+/* ================================
+   SERVICE CARDS
+================================ */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 0 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 300px;
+  padding-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px 12px 0 0;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin-top: 12px;
+  color: var(--main-green);
+}
+
+.card p {
+  padding: 0 15px;
+  opacity: 0.9;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* ================================
+   FOOTER
+================================ */
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  background: var(--earth-brown);
+  color: white;
+  text-align: center;
+}
+
+.navbar ul {
+    margin-bottom: unset;
+}
+
+.navbar h1 {
+    margin-bottom: unset;
+}
